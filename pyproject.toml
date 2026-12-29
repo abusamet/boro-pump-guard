@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "boro-pump-guard"
+version = "0.1.0"
+description = "Offline boro irrigation pump season audit for Bangladesh: per-bigha/hourly/per-irrigation billing, dues, dry gaps, diesel cost and pump profit, EN/BN reports."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+requires-python = ">=3.9"
+keywords = ["bangladesh", "irrigation", "boro", "tubewell", "diesel", "small-business"]
+
+[project.scripts]
+boro-pump-guard = "boro_pump_guard.cli:main"
+
+[tool.setuptools]
+packages = ["boro_pump_guard"]
