@@ -1,0 +1,9 @@
+run_id,plot_id,run_date,hours,diesel_litres,diesel_price_taka,operator_taka,status
+R01,P01,2027-01-02,6,9,115,300,completed
+R02,P02,2027-01-03,4,6,115,200,completed
+R03,P03,2027-01-04,5,7.5,115,250,completed
+R04,P04,2027-01-05,3,4.5,115,150,completed
+R05,P01,2027-01-16,6,9,115,300,completed
+R06,P03,2027-01-18,5,15,115,250,partial
+R07,P04,2027-01-20,0,0,115,0,missed
+R08,P02,2027-01-28,4,6,120,200,completed

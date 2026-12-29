@@ -1,0 +1,6 @@
+plot_id,farmer,phone,area_bigha,crop,billing_mode,rate_taka,advance_taka,paid_taka,joined_date
+P01,Demo Farmer One,01710000001,3,boro,season_per_bigha,4500,5000,8500,2026-12-20
+P02,Demo Farmer Two,01710000002,2,boro,season_per_bigha,4500,3000,0,2026-12-20
+P03,Demo Farmer Three,01710000003,1.5,boro,hourly,220,0,2000,2026-12-22
+P04,Demo Farmer Four,01710000004,2,maize,per_irrigation,900,1000,0,2026-12-22
+P05,Demo Farmer Five,01710000005,1,boro,season_per_bigha,4500,4500,0,2027-01-05
